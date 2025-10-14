@@ -42,18 +42,18 @@ export class LoginPage {
     // * Procesar los datos del formulario
 
     // ? Primera forma de usar el método del servicio con un solo parametro
-    // const credenciales = {
-    //   email: this.formulario.value.correo ?? '',
-    //   password: this.formulario.value.contasena ?? '',
-    // };
+    const credenciales = {
+      email: this.formulario.value.correo ?? '',
+      password: this.formulario.value.contrasena ?? '',
+    };
 
-    // cons respuesta = this.authService.iniciaSesion(credenciales)
+    const respuesta = this.authService.iniciaSesion(credenciales)
 
     // ? Segunda forma de usar el método del servicio con mas de un parametro
-    const correo = this.formulario.value.correo ?? '';
-    const contrasena = this.formulario.value.contrasena ?? '';
+    // const correo = this.formulario.value.correo ?? '';
+    // const contrasena = this.formulario.value.contrasena ?? '';
 
-    const respuesta = this.authService.iniciaSesion(correo, contrasena);
+    // const respuesta = this.authService.iniciaSesion(correo, contrasena);
 
     this.respuestaBack.set(respuesta);
   }
